@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Facility | Digital Bite Dental & Implant Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header-light {
+            padding: var(--spacing-4xl) 0 var(--spacing-3xl);
+            text-align: center;
+            background-color: var(--color-bg-alt);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .page-header-light h1 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .page-header-light p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .facility-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-3xl);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal);
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-xl);
+            z-index: 10;
+            position: relative;
+        }
+
+        .standards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--spacing-xl);
+            margin-top: var(--spacing-3xl);
+        }
+
+        .standard-card {
+            background: white;
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            gap: var(--spacing-md);
+            align-items: flex-start;
+        }
+
+        .standard-icon {
+            background: var(--color-accent);
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--color-primary);
+        }
+
+        @media (max-width: 768px) {
+            .standards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <span>Emergency OR Appointments: <a href="tel:8019233440">📞 8019233440</a></span>
+            </div>
+            <div class="header-container">
+                <a href="index.html" class="logo">
+                    <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                    <div class="logo-text-wrapper">
+                        <span class="logo-text">Digital Bite</span>
+                        <span class="logo-subtext">Dental & Implant Hospital</span>
+                    </div>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="services.html" class="nav-item">Services</a>
+                    <a href="technology.html" class="nav-item">Technology</a>
+                    <a href="facility.html" class="nav-item active">Facility</a>
+                    <a href="contact.html" class="nav-item">Contact</a>
+                    <a href="tel:8019233440" class="btn btn-primary">Call 8019233440</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header-light">
+        <div class="container fade-up">
+            <span class="badge" style="margin-bottom: var(--spacing-sm);">The Clinic</span>
+            <h1>Modern, Clean, and Comfortable</h1>
+            <p>Designed with your peace of mind as the absolute priority. From the moment you walk in, you will notice
+                the difference in our approach to clinical environments.</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="facility-gallery">
+                <img src="hero-bg.png" alt="Clinical Operatory 1" class="gallery-img fade-up">
+                <img src="interior.avif" alt="waiting room" class="gallery-img fade-up">
+                <img src="exterior.avif" alt="exterior" class="gallery-img fade-up">
+            </div>
+
+            <h2 class="text-center" style="margin-top: var(--spacing-4xl);">Our Quality Standards</h2>
+
+            <div class="standards-grid">
+
+                <div class="standard-card fade-up">
+                    <div class="standard-icon">🧼</div>
+                    <div>
+                        <h3>Exacting Sterilization</h3>
+                        <p>We follow strict multi-step sterilization protocols. All instruments are ultrasonically
+                            cleaned, pouched, and autoclaved using Class B highly pressurized sterilizers. Your safety
+                            is non-negotiable.</p>
+                    </div>
+                </div>
+
+                <div class="standard-card fade-up delay-100">
+                    <div class="standard-icon">🛋️</div>
+                    <div>
+                        <h3>Comfort-First Design</h3>
+                        <p>Anxiety at the dentist is real. Our clinic features soothing colors, comfortable waiting
+                            areas, and ergonomic dental chairs designed specifically to reduce physical and mental
+                            strain during long procedures.</p>
+                    </div>
+                </div>
+
+                <div class="standard-card fade-up delay-200">
+                    <div class="standard-icon">🏢</div>
+                    <div>
+                        <h3>Dedicated Infrastructure</h3>
+                        <p>Digital Bite is not a small room. It is a multi-floor, dedicated dental facility designed
+                            from the ground up to support cutting-edge diagnostic machines and full-scale surgical
+                            suites.</p>
+                    </div>
+                </div>
+
+                <div class="standard-card fade-up delay-300">
+                    <div class="standard-icon">🚗</div>
+                    <div>
+                        <h3>Patient Convenience</h3>
+                        <p>We've eliminated the stress of getting to your appointment. Digital Bite offers ample
+                            dedicated parking right outside our facility in Beeramguda, ensuring a smooth, hassle-free
+                            arrival.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                        <div class="logo-text-wrapper">
+                            <span class="logo-text">Digital Bite</span>
+                            <span class="logo-subtext">Dental & Implant Hospital</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">A digitally advanced dental center focused on 3D precision dentistry and
+                        total patient comfort in Beeramguda.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="facility.html">The Clinic Facility</a></li>
+                        <li><a href="contact.html">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h3>Contact Center</h3>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <span style="flex-shrink: 0">📍</span>
+                            <span><strong>Location</strong><br><a href="https://maps.app.goo.gl/search" target="_blank" style="color:rgba(255,255,255,0.9); text-decoration: underline;">16-21, ICRISAT Colony, Phase 1, Ameenpur, police station road, Beeramguda, Hyderabad, Telangana 502032</a></span>
+                        </li>
+                        <li>
+                            <span style="flex-shrink: 0">🕒</span>
+                            <span><strong>Working Hours</strong><br>Mon-Sun: 10 am–10 pm</span>
+                        </li>
+                    </ul>
+                    <a href="tel:8019233440" class="phone-massive">8019233440</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital Bite Multispeciality Dental Hospital.</p>
+                <p>Dr. M. Nagajyothi, MDS</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

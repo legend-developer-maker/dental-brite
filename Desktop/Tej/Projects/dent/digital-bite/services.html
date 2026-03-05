@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Digital Bite Dental & Implant Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--spacing-4xl) 0 var(--spacing-3xl);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .page-header p {
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .service-detail-section {
+            padding: var(--spacing-4xl) 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .service-detail-section:last-child {
+            border-bottom: none;
+        }
+
+        .service-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
+        }
+
+        .service-detail-grid.reverse .service-text {
+            order: 2;
+        }
+
+        .service-detail-grid.reverse .service-image {
+            order: 1;
+        }
+
+        .service-image {
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            background: var(--color-bg-alt);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-muted);
+            font-weight: bold;
+        }
+
+        .service-list-large {
+            list-style: none;
+            margin-top: var(--spacing-lg);
+        }
+
+        .service-list-large li {
+            padding-left: 2.5rem;
+            position: relative;
+            margin-bottom: var(--spacing-md);
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--color-primary-dark);
+        }
+
+        .service-list-large li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            background: var(--color-secondary-fade);
+            color: var(--color-primary);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            top: -2px;
+        }
+
+        @media (max-width: 900px) {
+            .service-detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-detail-grid.reverse .service-text,
+            .service-detail-grid.reverse .service-image {
+                order: unset;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <span>Emergency OR Appointments: <a href="tel:8019233440">📞 8019233440</a></span>
+            </div>
+            <div class="header-container">
+                <a href="index.html" class="logo">
+                    <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                    <div class="logo-text-wrapper">
+                        <span class="logo-text">Digital Bite</span>
+                        <span class="logo-subtext">Dental & Implant Hospital</span>
+                    </div>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="services.html" class="nav-item active">Services</a>
+                    <a href="technology.html" class="nav-item">Technology</a>
+                    <a href="facility.html" class="nav-item">Facility</a>
+                    <a href="contact.html" class="nav-item">Contact</a>
+                    <a href="tel:8019233440" class="btn btn-primary">Call 8019233440</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container fade-up">
+            <h1>Our Dental Services</h1>
+            <p>Comprehensive, multi-speciality care driven by 3D precision technology and decades of expertise.</p>
+        </div>
+    </div>
+
+    <section id="implants" class="service-detail-section">
+        <div class="container service-detail-grid reverse">
+            <div class="service-text fade-up">
+                <span class="badge">Restoration</span>
+                <h2>Dental Implants & Tooth Replacement</h2>
+                <p>Missing teeth can affect your confidence and ability to eat. We provide permanent, incredibly strong
+                    replacements that look and feel completely natural.</p>
+                <ul class="service-list-large">
+                    <li>Surgical Dental Implant Fixing</li>
+                    <li>Precision Milled Ceramic Crowns</li>
+                    <li>Full Mouth Bridges & Prosthodontics</li>
+                </ul>
+            </div>
+            <div class="service-image fade-up delay-200">
+                <img src="crown-implant.jpg" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <section id="restoration" class="service-detail-section section-bg-page">
+        <div class="container service-detail-grid reverse">
+            <div class="service-text fade-up">
+                <span class="badge">Endodontics</span>
+                <h2>Root Canal & Restorative Care</h2>
+                <p>Save your natural teeth with our painless root canal treatments. We utilize digital apex locators and
+                    3D scanners to ensure the infection is cleared and the final crown fits perfectly.</p>
+                <ul class="service-list-large">
+                    <li>Painless Single & Multi-visit RCT</li>
+                    <li>Crown Design using 3D Scanner Data</li>
+                    <li>Tooth-colored Fillings</li>
+                </ul>
+            </div>
+            <div class="service-image fade-up delay-200">
+                <img src="root-canal.jpg" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <section id="cosmetic" class="service-detail-section">
+        <div class="container service-detail-grid reverse">
+            <div class="service-text fade-up">
+                <span class="badge">Aesthetics</span>
+                <h2>Cosmetic & Smile Enhancement</h2>
+                <p>Your smile is your signature. We offer advanced aesthetic procedures to align, brighten, and
+                    perfectly shape your teeth.</p>
+                <ul class="service-list-large">
+                    <li>Custom Digital Smile Design</li>
+                    <li>Invisible Clear Aligners</li>
+                    <li>Porcelain Veneers</li>
+                </ul>
+            </div>
+            <div class="service-image fade-up delay-200">
+                <img src="aligner.jpg" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <section id="laser" class="service-detail-section section-bg-page">
+        <div class="container service-detail-grid reverse">
+            <div class="service-text fade-up">
+                <span class="badge">Prevention</span>
+                <h2>Laser & Preventive Care</h2>
+                <p>Maintaining oral health is easier than ever. We use modern scalers and lasers to perform deep
+                    cleaning and gum therapies with minimal to no discomfort.</p>
+                <ul class="service-list-large">
+                    <li>Minimally Invasive Laser Dentistry</li>
+                    <li>Ultrasonic Deep Scaling</li>
+                    <li>Air Polishing for Stain Removal</li>
+                </ul>
+            </div>
+            <div class="service-image fade-up delay-200">
+                <img src="laser-treat.jpg" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                        <div class="logo-text-wrapper">
+                            <span class="logo-text">Digital Bite</span>
+                            <span class="logo-subtext">Dental & Implant Hospital</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">A digitally advanced dental center focused on 3D precision dentistry and
+                        total patient comfort in Beeramguda.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="facility.html">The Clinic Facility</a></li>
+                        <li><a href="contact.html">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h3>Contact Center</h3>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <span style="flex-shrink: 0">📍</span>
+                            <span><strong>Location</strong><br><a href="https://maps.app.goo.gl/search" target="_blank" style="color:rgba(255,255,255,0.9); text-decoration: underline;">16-21, ICRISAT Colony, Phase 1, Ameenpur, police station road, Beeramguda, Hyderabad, Telangana 502032</a></span>
+                        </li>
+                        <li>
+                            <span style="flex-shrink: 0">🕒</span>
+                            <span><strong>Working Hours</strong><br>Mon-Sun: 10 am–10 pm</span>
+                        </li>
+                    </ul>
+                    <a href="tel:8019233440" class="phone-massive">8019233440</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital Bite Multispeciality Dental Hospital.</p>
+                <p>Dr. M. Nagajyothi, MDS</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

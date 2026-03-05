@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology | Digital Bite Dental & Implant Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--spacing-4xl) 0 var(--spacing-3xl);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .page-header p {
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .tech-feature {
+            padding: var(--spacing-4xl) 0;
+        }
+
+        .tech-feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
+        }
+
+        .tech-feature-grid.reverse .tech-text {
+            order: 2;
+        }
+
+        .tech-feature-grid.reverse .tech-image {
+            order: 1;
+        }
+
+        .tech-image {
+            position: relative;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+            overflow: hidden;
+        }
+
+        .tech-image img {
+            width: 100%;
+            display: block;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            margin-top: var(--spacing-md);
+            border-left: 4px solid var(--color-secondary);
+        }
+
+        .benefit-card strong {
+            color: var(--color-primary-dark);
+            display: block;
+            margin-bottom: 0.25rem;
+            font-size: 1.125rem;
+        }
+
+        @media (max-width: 900px) {
+            .tech-feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tech-feature-grid.reverse .tech-text,
+            .tech-feature-grid.reverse .tech-image {
+                order: unset;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <span>Emergency OR Appointments: <a href="tel:8019233440">📞 8019233440</a></span>
+            </div>
+            <div class="header-container">
+                <a href="index.html" class="logo">
+                    <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                    <div class="logo-text-wrapper">
+                        <span class="logo-text">Digital Bite</span>
+                        <span class="logo-subtext">Dental & Implant Hospital</span>
+                    </div>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="services.html" class="nav-item">Services</a>
+                    <a href="technology.html" class="nav-item active">Technology</a>
+                    <a href="facility.html" class="nav-item">Facility</a>
+                    <a href="contact.html" class="nav-item">Contact</a>
+                    <a href="tel:8019233440" class="btn btn-primary">Call 8019233440</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container fade-up">
+            <h1>The Digital Advantage</h1>
+            <p>We invest heavily in the world's most advanced dental technology so you can experience painless,
+                flawless, and faster procedures.</p>
+        </div>
+    </div>
+
+    <section class="tech-feature">
+        <div class="container tech-feature-grid">
+            <div class="tech-text fade-up">
+                <span class="badge">Diagnostics</span>
+                <h2>3D CBCT Precision Imaging</h2>
+                <p>Traditional 2D X-rays involve guesswork. Cone Beam Computed Tomography (CBCT) gives our specialists a
+                    complete 3-dimensional view of your jawbone, teeth, nerves, and tissues.</p>
+                <div class="benefit-card">
+                    <strong>Patient Benefit</strong>
+                    <span>Allows for sub-millimeter precision when planning implant surgeries or root canals, completely
+                        eliminating surprises.</span>
+                </div>
+            </div>
+            <div class="tech-image fade-up delay-200">
+                <img src="tech-bg.png" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-feature section-bg-alt" style="margin: 0; padding: var(--spacing-4xl) 0;">
+        <div class="container tech-feature-grid reverse">
+            <div class="tech-text fade-up">
+                <span class="badge">Impressions</span>
+                <h2>Intraoral 3D Digital Scanners</h2>
+                <p>Say goodbye to the uncomfortable, gag-inducing putty used for traditional dental molds. Our optical
+                    scanners create a perfect digital replica of your teeth in seconds.</p>
+                <div class="benefit-card">
+                    <strong>Patient Benefit</strong>
+                    <span>Faster, highly comfortable process resulting in crowns and aligners that fit perfectly on the
+                        very first try.</span>
+                </div>
+            </div>
+            <div class="tech-image fade-up delay-200">
+                <img src="ISCV.webp" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <section class="tech-feature">
+        <div class="container tech-feature-grid">
+            <div class="tech-text fade-up">
+                <span class="badge">Treatment</span>
+                <h2>Advanced Dental Lasers</h2>
+                <p>Laser dentistry represents a paradigm shift in patient comfort. We utilize focused light beams to
+                    perform soft tissue procedures, deep cleanings, and cavity preparations.</p>
+                <div class="benefit-card">
+                    <strong>Patient Benefit</strong>
+                    <span>Minimally invasive, significantly faster healing times, less bleeding, and virtually painless
+                        procedures (often requiring less anesthesia).</span>
+                </div>
+            </div>
+            <div class="tech-image fade-up delay-200">
+                <img src="dlt.png" alt="3D CBCT Machine">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                        <div class="logo-text-wrapper">
+                            <span class="logo-text">Digital Bite</span>
+                            <span class="logo-subtext">Dental & Implant Hospital</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">A digitally advanced dental center focused on 3D precision dentistry and
+                        total patient comfort in Beeramguda.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="facility.html">The Clinic Facility</a></li>
+                        <li><a href="contact.html">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h3>Contact Center</h3>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <span style="flex-shrink: 0">📍</span>
+                            <span><strong>Location</strong><br><a href="https://maps.app.goo.gl/search" target="_blank" style="color:rgba(255,255,255,0.9); text-decoration: underline;">16-21, ICRISAT Colony, Phase 1, Ameenpur, police station road, Beeramguda, Hyderabad, Telangana 502032</a></span>
+                        </li>
+                        <li>
+                            <span style="flex-shrink: 0">🕒</span>
+                            <span><strong>Working Hours</strong><br>Mon-Sun: 10 am–10 pm</span>
+                        </li>
+                    </ul>
+                    <a href="tel:8019233440" class="phone-massive">8019233440</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital Bite Multispeciality Dental Hospital.</p>
+                <p>Dr. M. Nagajyothi, MDS</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

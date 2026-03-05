@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Book | Digital Bite Dental & Implant Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-4xl);
+            margin-top: var(--spacing-2xl);
+        }
+
+        .contact-info-card {
+            background: var(--gradient-primary);
+            color: white;
+            padding: var(--spacing-2xl);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .contact-info-card h2,
+        .contact-info-card h3 {
+            color: white;
+        }
+
+        .contact-info-card p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .info-block {
+            margin-top: var(--spacing-xl);
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .info-row-icon {
+            background: rgba(255, 255, 255, 0.1);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .info-row-text strong {
+            display: block;
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+            color: white;
+        }
+
+        .info-row-text span {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
+            line-height: 1.4;
+            display: block;
+        }
+
+        .booking-form {
+            padding: var(--spacing-xl);
+            background: white;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--color-border);
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--color-primary-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: all var(--transition-fast);
+            background-color: var(--color-bg-page);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px var(--color-secondary-fade);
+            background-color: white;
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        @media (max-width: 900px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <span>Emergency OR Appointments: <a href="tel:8019233440">📞 8019233440</a></span>
+            </div>
+            <div class="header-container">
+                <a href="index.html" class="logo">
+                    <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                    <div class="logo-text-wrapper">
+                        <span class="logo-text">Digital Bite</span>
+                        <span class="logo-subtext">Dental & Implant Hospital</span>
+                    </div>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-item">Home</a>
+                    <a href="services.html" class="nav-item">Services</a>
+                    <a href="technology.html" class="nav-item">Technology</a>
+                    <a href="facility.html" class="nav-item">Facility</a>
+                    <a href="contact.html" class="nav-item active">Contact</a>
+                    <a href="tel:8019233440" class="btn btn-primary">Call 8019233440</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="section section-bg-alt">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2>Book Your Appointment</h2>
+                <p>Ready to experience the future of dental care? Call our clinic directly or fill out the form below to
+                    request a callback.</p>
+            </div>
+
+            <div class="contact-layout">
+
+                <!-- Information Card (Deep Blue) -->
+                <div class="contact-info-card fade-up">
+                    <span class="badge"
+                        style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2); margin-bottom: var(--spacing-md);">Contact
+                        Details</span>
+                    <h2>We are here to help.</h2>
+                    <p>Our friendly staff is ready to assist you in scheduling the earliest available appointment with
+                        Dr. M. Nagajyothi, MDS.</p>
+
+                    <div class="info-block">
+                        <div class="info-row">
+                            <div class="info-row-icon">📞</div>
+                            <div class="info-row-text">
+                                <strong>Phone Number</strong>
+                                <span><a href="tel:8019233440"
+                                        style="color:white; text-decoration: underline;">8019233440</a></span>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <div class="info-row-icon">📍</div>
+                            <div class="info-row-text">
+                                <strong>Clinic Location</strong>
+                                <span><a href="https://maps.app.goo.gl/search" target="_blank" style="color:white; text-decoration: underline;">16-21, ICRISAT Colony, Phase 1, Ameenpur, police station road, Beeramguda, Hyderabad, Telangana 502032</a></span>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <div class="info-row-icon">🕒</div>
+                            <div class="info-row-text">
+                                <strong>Working Hours</strong>
+                                <span>Mon-Sun: 10 am–10 pm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form fade-up delay-100">
+                    <h3 style="margin-bottom: var(--spacing-lg);">Request a Call Back</h3>
+                    <form action="#" method="POST"
+                        onsubmit="event.preventDefault(); alert('In a live environment, this would submit your booking request.');">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Enter your mobile number"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Interested Service</label>
+                            <select id="service" class="form-control">
+                                <option value="">Select a general category...</option>
+                                <option value="implants">Dental Implants / Crowns</option>
+                                <option value="root-canal">Root Canal Treatment</option>
+                                <option value="cosmetic">Cosmetic / Aligners</option>
+                                <option value="general">General Checkup / Cleaning</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Notes (Optional)</label>
+                            <textarea id="message" class="form-control"
+                                placeholder="Describe your dental issue briefly..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="logo.jpg" alt="Digital Bite Logo" class="logo-img">
+                        <div class="logo-text-wrapper">
+                            <span class="logo-text">Digital Bite</span>
+                            <span class="logo-subtext">Dental & Implant Hospital</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">A digitally advanced dental center focused on 3D precision dentistry and
+                        total patient comfort in Beeramguda.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="technology.html">Technology</a></li>
+                        <li><a href="facility.html">The Clinic Facility</a></li>
+                        <li><a href="contact.html">Contact & Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h3>Contact Center</h3>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <span style="flex-shrink: 0">📍</span>
+                            <span><strong>Location</strong><br><a href="https://maps.app.goo.gl/search" target="_blank" style="color:rgba(255,255,255,0.9); text-decoration: underline;">16-21, ICRISAT Colony, Phase 1, Ameenpur, police station road, Beeramguda, Hyderabad, Telangana 502032</a></span>
+                        </li>
+                        <li>
+                            <span style="flex-shrink: 0">🕒</span>
+                            <span><strong>Working Hours</strong><br>Mon-Sun: 10 am–10 pm</span>
+                        </li>
+                    </ul>
+                    <a href="tel:8019233440" class="phone-massive">8019233440</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital Bite Multispeciality Dental Hospital.</p>
+                <p>Dr. M. Nagajyothi, MDS</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
